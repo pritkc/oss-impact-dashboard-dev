@@ -12,7 +12,7 @@
   },
   "contributors": {},
   "documentation_analytics": {
-    "collected_at": "2026-11-23T22:04:24.312161Z",
+    "collected_at": "2026-11-30T23:27:12.170597Z",
     "endpoint": "/stats/total",
     "http_status": 404,
     "limitations": [
@@ -27,8 +27,8 @@
     "popular_pages": [],
     "provider": "goatcounter",
     "reporting_period": {
-      "end": "2026-11-23T22:00:00Z",
-      "start": "2025-11-28T22:00:00Z"
+      "end": "2026-11-30T23:00:00Z",
+      "start": "2025-12-05T23:00:00Z"
     },
     "requests_used": 1,
     "search_count": null,
@@ -43,7 +43,7 @@
     "trend": [],
     "visitor_count": null
   },
-  "generated_at": "2026-11-23T22:04:21.754123Z",
+  "generated_at": "2026-11-30T23:27:09.898412Z",
   "github_actions": {},
   "github_activity": {},
   "github_governance": {},
@@ -99,13 +99,13 @@
     },
     "zenodo": {
       "doi": "10.5281/zenodo.20128874",
-      "downloads": 474,
+      "downloads": 483,
       "record_url": null,
       "title": "MOLE User Manual",
-      "unique_downloads": 400,
-      "unique_views": 757,
+      "unique_downloads": 409,
+      "unique_views": 767,
       "version": "1.2.0",
-      "views": 792
+      "views": 802
     }
   },
   "items": [],
@@ -165,104 +165,20 @@
   },
   "readthedocs": {
     "collection": {
-      "collected_at": "2026-11-09T19:35:15+00:00",
+      "collected_at": "2026-11-30T22:06:04+00:00",
       "exports": [
         "traffic_200",
         "traffic_404",
         "search"
       ],
-      "last_error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('#id_login') to be visible\n",
+      "last_error": null,
       "project_slug": "mole-docs",
       "retention_days": 90,
-      "stale": true
+      "stale": false
     },
     "daily_no_result_searches": [],
     "daily_searches": [],
     "daily_views": [
-      {
-        "date": "2026-08-11",
-        "views": 8
-      },
-      {
-        "date": "2026-08-12",
-        "views": 60
-      },
-      {
-        "date": "2026-08-13",
-        "views": 17
-      },
-      {
-        "date": "2026-08-14",
-        "views": 28
-      },
-      {
-        "date": "2026-08-15",
-        "views": 32
-      },
-      {
-        "date": "2026-08-16",
-        "views": 12
-      },
-      {
-        "date": "2026-08-17",
-        "views": 10
-      },
-      {
-        "date": "2026-08-18",
-        "views": 29
-      },
-      {
-        "date": "2026-08-19",
-        "views": 40
-      },
-      {
-        "date": "2026-08-20",
-        "views": 17
-      },
-      {
-        "date": "2026-08-21",
-        "views": 7
-      },
-      {
-        "date": "2026-08-22",
-        "views": 17
-      },
-      {
-        "date": "2026-08-23",
-        "views": 18
-      },
-      {
-        "date": "2026-08-24",
-        "views": 21
-      },
-      {
-        "date": "2026-08-25",
-        "views": 16
-      },
-      {
-        "date": "2026-08-26",
-        "views": 45
-      },
-      {
-        "date": "2026-08-27",
-        "views": 10
-      },
-      {
-        "date": "2026-08-28",
-        "views": 8
-      },
-      {
-        "date": "2026-08-29",
-        "views": 9
-      },
-      {
-        "date": "2026-08-30",
-        "views": 20
-      },
-      {
-        "date": "2026-08-31",
-        "views": 24
-      },
       {
         "date": "2026-09-01",
         "views": 19
@@ -541,7 +457,91 @@
       },
       {
         "date": "2026-11-09",
+        "views": 31
+      },
+      {
+        "date": "2026-11-10",
+        "views": 50
+      },
+      {
+        "date": "2026-11-11",
+        "views": 41
+      },
+      {
+        "date": "2026-11-12",
+        "views": 31
+      },
+      {
+        "date": "2026-11-13",
+        "views": 30
+      },
+      {
+        "date": "2026-11-14",
+        "views": 13
+      },
+      {
+        "date": "2026-11-15",
         "views": 18
+      },
+      {
+        "date": "2026-11-16",
+        "views": 17
+      },
+      {
+        "date": "2026-11-17",
+        "views": 31
+      },
+      {
+        "date": "2026-11-18",
+        "views": 135
+      },
+      {
+        "date": "2026-11-19",
+        "views": 22
+      },
+      {
+        "date": "2026-11-20",
+        "views": 41
+      },
+      {
+        "date": "2026-11-21",
+        "views": 27
+      },
+      {
+        "date": "2026-11-22",
+        "views": 8
+      },
+      {
+        "date": "2026-11-23",
+        "views": 38
+      },
+      {
+        "date": "2026-11-24",
+        "views": 23
+      },
+      {
+        "date": "2026-11-25",
+        "views": 38
+      },
+      {
+        "date": "2026-11-26",
+        "views": 43
+      },
+      {
+        "date": "2026-11-27",
+        "views": 20
+      },
+      {
+        "date": "2026-11-28",
+        "views": 30
+      },
+      {
+        "date": "2026-11-29",
+        "views": 34
+      },
+      {
+        "date": "2026-11-30",
+        "views": 24
       }
     ],
     "history": {
@@ -649,13 +649,20 @@
           "not_found_count": 84,
           "search_total": 0,
           "views_total": 3172
+        },
+        {
+          "collected_at": "2026-11-30T22:06:04+00:00",
+          "date": "2026-11-30",
+          "no_result_search_count": 0,
+          "not_found_count": 191,
+          "search_total": 0,
+          "views_total": 3451
         }
       ],
       "schema_version": 1
     },
-    "message": "Reusing the last successful Read the Docs dataset because the latest scheduled collection failed.",
     "no_result_search_count": 0,
-    "not_found_count": 84,
+    "not_found_count": 191,
     "not_found_pages": [
       {
         "path": "/intros/contributing_wrapper.html",
@@ -668,9 +675,39 @@
         "views": 6
       },
       {
+        "path": "/api/matlab_octave/index-beta.html",
+        "version": "main",
+        "views": 3
+      },
+      {
         "path": "/index.html",
         "version": "latest",
         "views": 3
+      },
+      {
+        "path": "/Mixed/2D/index.html",
+        "version": "docs-fix-ose-org-images-2.0",
+        "views": 2
+      },
+      {
+        "path": "/Mixed/3D/index.html",
+        "version": "docs-fix-ose-org-images-2.0",
+        "views": 2
+      },
+      {
+        "path": "/Navier-Stokes/Lock-Exchange.html",
+        "version": "docs-fix-ose-org-images-2.0",
+        "views": 2
+      },
+      {
+        "path": "/Time-Integrators/index.html",
+        "version": "docs-fix-ose-org-images-2.0",
+        "views": 2
+      },
+      {
+        "path": "/Tutorials/Two_Way_Wave_Equation/Two_Way_Wave_Equation.html",
+        "version": "docs-fix-ose-org-images-2.0",
+        "views": 2
       },
       {
         "path": "/api/matlab_octave/api.html",
@@ -685,6 +722,21 @@
       {
         "path": "/api/matlab_octave/matlab_index.html",
         "version": "main",
+        "views": 2
+      },
+      {
+        "path": "/api/matlab_octave/matlab_index.html",
+        "version": "main",
+        "views": 2
+      },
+      {
+        "path": "/examples/3D/Convection-Diffusion.html",
+        "version": "docs-fix-ose-org-images-2.0",
+        "views": 2
+      },
+      {
+        "path": "/examples/Elliptic/Elliptic1D-Left-Dirichlet-Right-Neumann.html",
+        "version": "docs-fix-ose-org-images-222",
         "views": 2
       },
       {
@@ -711,51 +763,6 @@
         "path": "/CITATION.cff",
         "version": "docs-fix-ose-org-images-2.0",
         "views": 1
-      },
-      {
-        "path": "/CITATION.cff",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/CITATION.cff",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/CITATION.cff",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/CITATION.cff",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/Integration/Integration1D.html",
-        "version": "docs-fix-ose-org-images-222",
-        "views": 1
-      },
-      {
-        "path": "/_sources/dev-notes/CONTRIBUTING.md",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/api/matlab_octave/api.html",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/api/matlab_octave/api.html",
-        "version": "main",
-        "views": 1
-      },
-      {
-        "path": "/api/matlab_octave/index-beta.html",
-        "version": "main",
-        "views": 1
       }
     ],
     "provenance": {
@@ -764,7 +771,6 @@
     },
     "provider": "readthedocs",
     "search_total": 0,
-    "status": "stale",
     "top_pages": [
       {
         "path": "/index.html",
@@ -775,6 +781,11 @@
         "path": "/intros/gettingstarted.html",
         "version": "main",
         "views": 172
+      },
+      {
+        "path": "/api/octave/api.html",
+        "version": "main",
+        "views": 49
       },
       {
         "path": "/index.html",
@@ -807,11 +818,6 @@
         "views": 13
       },
       {
-        "path": "/examples/Time-Integrators/RK4.html",
-        "version": "main",
-        "views": 13
-      },
-      {
         "path": "/intros/contributing_wrapper.html",
         "version": "main",
         "views": 13
@@ -827,12 +833,12 @@
         "views": 12
       },
       {
-        "path": "/api/matlab_octave/api.html",
+        "path": "/api/cpp/operators.html",
         "version": "main",
-        "views": 11
+        "views": 10
       },
       {
-        "path": "/api/cpp/operators.html",
+        "path": "/examples/Time-Integrators/RK4.html",
         "version": "main",
         "views": 10
       },
@@ -840,11 +846,6 @@
         "path": "/intros/gettingstarted.html",
         "version": "main",
         "views": 10
-      },
-      {
-        "path": "/examples/Time-Integrators/RK4.html",
-        "version": "main",
-        "views": 9
       },
       {
         "path": "/index.html",
@@ -865,10 +866,15 @@
         "path": "/examples/Time-Integrators/RK4.html",
         "version": "main",
         "views": 8
+      },
+      {
+        "path": "/examples/Time-Integrators/RK4.html",
+        "version": "main",
+        "views": 8
       }
     ],
-    "unique_pages": 206,
-    "views_total": 3172
+    "unique_pages": 221,
+    "views_total": 3451
   },
   "releases": {},
   "reporting_period": {
@@ -1610,12 +1616,45 @@
           "watchers": null,
           "zenodo_downloads": 466,
           "zenodo_views": 764
+        },
+        {
+          "adoption_found_count": null,
+          "bus_factor": null,
+          "change_request_closure_ratio": null,
+          "citation_count": 12,
+          "community_standards_compliance_score": null,
+          "date": "2026-11-23",
+          "documentation_no_result_search_count": null,
+          "documentation_not_found_count": null,
+          "documentation_page_hits": null,
+          "documentation_search_count": null,
+          "documentation_visitors": null,
+          "environment": "production",
+          "forks": null,
+          "generated_at": "2026-11-23T22:04:21.754123Z",
+          "github_commits_last_52w": null,
+          "github_open_security_alerts": 0,
+          "github_traffic_clones": null,
+          "github_traffic_clones_unique": null,
+          "github_traffic_views": null,
+          "median_bug_close_days": null,
+          "newcomer_first_pr_authors": null,
+          "newcomer_first_pr_merged": null,
+          "openssf_score": null,
+          "project_id": "mole",
+          "readthedocs_views": 3172,
+          "release_cadence_stddev_days": null,
+          "stars": null,
+          "watchers": null,
+          "zenodo_downloads": 474,
+          "zenodo_views": 792
         }
       ]
     },
     "trends": {
       "adoption_found_count": [
         1,
+        null,
         null,
         null,
         null,
@@ -1660,6 +1699,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "change_request_closure_ratio": [
@@ -1669,6 +1709,7 @@
         0.831,
         0.827,
         0.83,
+        null,
         null,
         null,
         null,
@@ -1708,10 +1749,12 @@
         5,
         5,
         7,
+        12,
         12
       ],
       "community_standards_compliance_score": [
         0.8,
+        null,
         null,
         null,
         null,
@@ -1756,11 +1799,13 @@
         "2026-10-26",
         "2026-11-02",
         "2026-11-09",
-        "2026-11-16"
+        "2026-11-16",
+        "2026-11-23"
       ],
       "documentation_no_result_search_count": [
         0,
         0,
+        null,
         null,
         null,
         null,
@@ -1804,9 +1849,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "documentation_page_hits": [
+        null,
         null,
         null,
         null,
@@ -1852,11 +1899,13 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "documentation_visitors": [
         0,
         5,
+        null,
         null,
         null,
         null,
@@ -1900,6 +1949,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "github_commits_last_52w": [
@@ -1909,6 +1959,7 @@
         443,
         441,
         443,
+        null,
         null,
         null,
         null,
@@ -1948,6 +1999,7 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "github_traffic_clones": [
@@ -1957,6 +2009,7 @@
         1554,
         913,
         569,
+        null,
         null,
         null,
         null,
@@ -1996,6 +2049,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "median_bug_close_days": [
@@ -2005,6 +2059,7 @@
         5.52,
         5.52,
         5.52,
+        null,
         null,
         null,
         null,
@@ -2044,6 +2099,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "newcomer_first_pr_merged": [
@@ -2068,9 +2124,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "openssf_score": [
+        null,
         null,
         null,
         null,
@@ -2116,6 +2174,7 @@
         3170,
         3258,
         3172,
+        3172,
         3172
       ],
       "release_cadence_stddev_days": [
@@ -2125,6 +2184,7 @@
         75.4,
         75.4,
         75.4,
+        null,
         null,
         null,
         null,
@@ -2164,6 +2224,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "watchers": [
@@ -2173,6 +2234,7 @@
         10,
         10,
         10,
+        null,
         null,
         null,
         null,
@@ -2212,33 +2274,34 @@
         445,
         453,
         460,
-        466
+        466,
+        474
       ]
     }
   },
   "source_status": {
     "community_standards": {
-      "last_updated": "2026-11-23T22:04:24.607133Z",
+      "last_updated": "2026-11-30T23:27:12.409908Z",
       "message": "Community standards check requires GH_PAT_MOLE",
       "status": "error"
     },
     "documentation_analytics": {
-      "collected_at": "2026-11-23T22:04:24.312161Z",
-      "last_updated": "2026-11-23T22:04:24.312187Z",
+      "collected_at": "2026-11-30T23:27:12.170597Z",
+      "last_updated": "2026-11-30T23:27:12.170608Z",
       "limitation": "GoatCounter configuration and API access are required.",
       "message": "GoatCounter API request failed with HTTP 404: provider error",
       "provider": "goatcounter",
       "status": "error"
     },
     "engagement": {
-      "last_updated": "2026-11-23T22:04:24.607384Z",
+      "last_updated": "2026-11-30T23:27:12.410185Z",
       "limitation": null,
       "message": "Issue comment or PR review data was not collected.",
       "status": "unavailable"
     },
     "github": {
       "authenticated": false,
-      "last_updated": "2026-11-23T22:04:21.873403Z",
+      "last_updated": "2026-11-30T23:27:09.998364Z",
       "limitation": "Uses public GitHub repository, issue, pull request, release and contributor APIs. Some historic label and reopen events may be unavailable.",
       "message": "GitHub API request failed: 401 https://api.github.com/repos/csrc-sdsu/mole\n{\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
       "rate_limit_remaining": null,
@@ -2248,80 +2311,80 @@
       "status": "error"
     },
     "github_actions": {
-      "last_updated": "2026-11-23T22:04:23.143454Z",
+      "last_updated": "2026-11-30T23:27:11.018882Z",
       "limitation": "Requires Actions read permissions and an authenticated token.",
       "message": "GitHub API request failed: 401 https://api.github.com/repos/csrc-sdsu/mole\n{\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
       "source_url": "https://api.github.com/repos/csrc-sdsu/mole/actions/runs",
       "status": "error"
     },
     "github_activity": {
-      "last_updated": "2026-11-23T22:04:23.245724Z",
+      "last_updated": "2026-11-30T23:27:11.100211Z",
       "limitation": "Repository statistics may be computed asynchronously by GitHub.",
       "message": "GitHub API request failed: 401 https://api.github.com/repos/csrc-sdsu/mole/stats/participation\n{\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
       "source_url": "https://api.github.com/repos/csrc-sdsu/mole/stats/participation",
       "status": "error"
     },
     "github_governance": {
-      "last_updated": "2026-11-23T22:04:23.814304Z",
+      "last_updated": "2026-11-30T23:27:11.672450Z",
       "limitation": "Branch protection, rulesets, environments, and community profile data require repository admin access.",
       "message": "GitHub API request failed: 401 https://api.github.com/repos/csrc-sdsu/mole\n{\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
       "source_url": "https://api.github.com/repos/csrc-sdsu/mole/community/profile",
       "status": "error"
     },
     "github_security": {
-      "last_updated": "2026-11-23T22:04:23.620346Z",
+      "last_updated": "2026-11-30T23:27:11.496954Z",
       "limitation": "Aggregated alert counts only; sensitive vulnerability details are omitted.",
       "message": null,
       "source_url": "https://api.github.com/repos/csrc-sdsu/mole/code-scanning/alerts",
       "status": "available"
     },
     "github_traffic": {
-      "last_updated": "2026-11-23T22:04:23.037119Z",
+      "last_updated": "2026-11-30T23:27:10.932671Z",
       "limitation": "Requires repository traffic permissions; implementation is credential-gated.",
       "message": "GitHub API request failed: 401 https://api.github.com/repos/csrc-sdsu/mole/traffic/views\n{\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
       "source_url": "https://api.github.com/repos/csrc-sdsu/mole/traffic",
       "status": "error"
     },
     "openalex": {
-      "last_updated": "2026-11-23T22:04:22.951503Z",
+      "last_updated": "2026-11-30T23:27:10.847179Z",
       "limitation": "OpenAlex citation counts can lag publisher and Crossref updates.",
       "message": null,
       "source_url": "https://openalex.org/doi:10.21105/joss.06288",
       "status": "available"
     },
     "openssf_scorecard": {
-      "last_updated": "2026-11-23T22:04:24.607105Z",
+      "last_updated": "2026-11-30T23:27:12.409885Z",
       "limitation": "OpenSSF Scorecard evaluates the top 1M GitHub projects; repos outside this set may not have scores.",
       "message": "Identifier not configured",
       "source_url": "https://scorecard.dev/viewer/?uri=github.com/csrc-sdsu/mole",
       "status": "unavailable"
     },
     "package_adoption": {
-      "last_updated": "2026-11-23T22:04:24.607142Z",
+      "last_updated": "2026-11-30T23:27:12.409915Z",
       "limitation": "Checks Spack, conda-forge, PyPI, and ecosyste.ms for package registry presence.",
       "message": "Access not configured",
       "source_url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https://github.com/csrc-sdsu/mole",
       "status": "unavailable"
     },
     "readthedocs": {
-      "collected_at": "2026-11-09T19:35:15+00:00",
-      "last_updated": "2026-11-23T22:04:23.814609Z",
-      "limitation": "Reuses the last successful Read the Docs dataset when collection fails.",
-      "message": "Reusing the last successful Read the Docs dataset because the latest scheduled collection failed.",
+      "collected_at": "2026-11-30T22:06:04+00:00",
+      "last_updated": "2026-11-30T23:27:11.672711Z",
+      "limitation": "Native Read the Docs exports; search aggregates omit raw query text.",
+      "message": null,
       "project_slug": "mole-docs",
       "provider": "readthedocs",
       "source_url": "https://mole-docs.readthedocs.io",
-      "status": "partial"
+      "status": "available"
     },
     "snapshots": {
-      "last_updated": "2026-11-23T22:04:24.607388Z",
+      "last_updated": "2026-11-30T23:27:12.410189Z",
       "limitation": "Stores only cumulative metrics that cannot be reconstructed from issue, PR or release timestamps.",
       "message": null,
       "source_url": "metrics-history.json",
       "status": "available"
     },
     "zenodo": {
-      "last_updated": "2026-11-23T22:04:22.517544Z",
+      "last_updated": "2026-11-30T23:27:10.530063Z",
       "limitation": "Zenodo statistics are cumulative public record totals.",
       "message": null,
       "source_url": "https://zenodo.org/records/20128874",
@@ -2348,16 +2411,16 @@
     "latest_release_age_days": null,
     "openssf_score": null,
     "readthedocs_no_result_search_count": 0,
-    "readthedocs_not_found_count": 84,
+    "readthedocs_not_found_count": 191,
     "readthedocs_search_total": 0,
-    "readthedocs_views": 3172,
+    "readthedocs_views": 3451,
     "release_cadence_stddev_days": null,
     "stars": null,
     "total_releases": null,
     "unique_contributors": null,
     "watchers": null,
-    "zenodo_downloads": 474,
-    "zenodo_views": 792
+    "zenodo_downloads": 483,
+    "zenodo_views": 802
   },
   "trends": {}
 }
