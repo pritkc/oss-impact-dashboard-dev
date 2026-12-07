@@ -1,6 +1,6 @@
 {
   "collection": {
-    "collected_at": "2026-11-30T22:06:04+00:00",
+    "collected_at": "2026-12-07T22:35:27+00:00",
     "exports": [
       "traffic_200",
       "traffic_404",
@@ -14,34 +14,6 @@
   "daily_no_result_searches": [],
   "daily_searches": [],
   "daily_views": [
-    {
-      "date": "2026-09-01",
-      "views": 19
-    },
-    {
-      "date": "2026-09-02",
-      "views": 30
-    },
-    {
-      "date": "2026-09-03",
-      "views": 13
-    },
-    {
-      "date": "2026-09-04",
-      "views": 21
-    },
-    {
-      "date": "2026-09-05",
-      "views": 5
-    },
-    {
-      "date": "2026-09-06",
-      "views": 9
-    },
-    {
-      "date": "2026-09-07",
-      "views": 7
-    },
     {
       "date": "2026-09-08",
       "views": 11
@@ -376,7 +348,35 @@
     },
     {
       "date": "2026-11-30",
-      "views": 24
+      "views": 35
+    },
+    {
+      "date": "2026-12-01",
+      "views": 32
+    },
+    {
+      "date": "2026-12-02",
+      "views": 33
+    },
+    {
+      "date": "2026-12-03",
+      "views": 21
+    },
+    {
+      "date": "2026-12-04",
+      "views": 51
+    },
+    {
+      "date": "2026-12-05",
+      "views": 33
+    },
+    {
+      "date": "2026-12-06",
+      "views": 20
+    },
+    {
+      "date": "2026-12-07",
+      "views": 33
     }
   ],
   "history": {
@@ -492,12 +492,20 @@
         "not_found_count": 191,
         "search_total": 0,
         "views_total": 3451
+      },
+      {
+        "collected_at": "2026-12-07T22:35:27+00:00",
+        "date": "2026-12-07",
+        "no_result_search_count": 0,
+        "not_found_count": 193,
+        "search_total": 0,
+        "views_total": 3581
       }
     ],
     "schema_version": 1
   },
   "no_result_search_count": 0,
-  "not_found_count": 191,
+  "not_found_count": 193,
   "not_found_pages": [
     {
       "path": "/intros/contributing_wrapper.html",
@@ -580,11 +588,6 @@
       "views": 2
     },
     {
-      "path": "/index.html",
-      "version": "latest",
-      "views": 2
-    },
-    {
       "path": "/intros/the-voting-system",
       "version": "docs-fix-ose-org-images-2.0",
       "views": 2
@@ -597,6 +600,11 @@
     {
       "path": "/CITATION.cff",
       "version": "docs-fix-ose-org-images-2.0",
+      "views": 1
+    },
+    {
+      "path": "/CITATION.cff",
+      "version": "main",
       "views": 1
     }
   ],
@@ -668,6 +676,11 @@
       "views": 12
     },
     {
+      "path": "/examples/Navier-Stokes/Cylinder-Flow-2D.html",
+      "version": "main",
+      "views": 11
+    },
+    {
       "path": "/api/cpp/operators.html",
       "version": "main",
       "views": 10
@@ -701,13 +714,8 @@
       "path": "/examples/Time-Integrators/RK4.html",
       "version": "main",
       "views": 8
-    },
-    {
-      "path": "/examples/Time-Integrators/RK4.html",
-      "version": "main",
-      "views": 8
     }
   ],
-  "unique_pages": 221,
-  "views_total": 3451
+  "unique_pages": 222,
+  "views_total": 3581
 }
