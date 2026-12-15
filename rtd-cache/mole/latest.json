@@ -1,6 +1,6 @@
 {
   "collection": {
-    "collected_at": "2026-12-07T22:35:27+00:00",
+    "collected_at": "2026-12-15T06:16:16+00:00",
     "exports": [
       "traffic_200",
       "traffic_404",
@@ -14,38 +14,6 @@
   "daily_no_result_searches": [],
   "daily_searches": [],
   "daily_views": [
-    {
-      "date": "2026-09-08",
-      "views": 11
-    },
-    {
-      "date": "2026-09-09",
-      "views": 30
-    },
-    {
-      "date": "2026-09-10",
-      "views": 49
-    },
-    {
-      "date": "2026-09-11",
-      "views": 29
-    },
-    {
-      "date": "2026-09-12",
-      "views": 12
-    },
-    {
-      "date": "2026-09-13",
-      "views": 19
-    },
-    {
-      "date": "2026-09-14",
-      "views": 24
-    },
-    {
-      "date": "2026-09-15",
-      "views": 18
-    },
     {
       "date": "2026-09-16",
       "views": 11
@@ -377,6 +345,38 @@
     {
       "date": "2026-12-07",
       "views": 33
+    },
+    {
+      "date": "2026-12-08",
+      "views": 57
+    },
+    {
+      "date": "2026-12-09",
+      "views": 58
+    },
+    {
+      "date": "2026-12-10",
+      "views": 14
+    },
+    {
+      "date": "2026-12-11",
+      "views": 22
+    },
+    {
+      "date": "2026-12-12",
+      "views": 18
+    },
+    {
+      "date": "2026-12-13",
+      "views": 17
+    },
+    {
+      "date": "2026-12-14",
+      "views": 14
+    },
+    {
+      "date": "2026-12-15",
+      "views": 5
     }
   ],
   "history": {
@@ -500,12 +500,20 @@
         "not_found_count": 193,
         "search_total": 0,
         "views_total": 3581
+      },
+      {
+        "collected_at": "2026-12-15T06:16:16+00:00",
+        "date": "2026-12-15",
+        "no_result_search_count": 0,
+        "not_found_count": 198,
+        "search_total": 0,
+        "views_total": 3594
       }
     ],
     "schema_version": 1
   },
   "no_result_search_count": 0,
-  "not_found_count": 193,
+  "not_found_count": 198,
   "not_found_pages": [
     {
       "path": "/intros/contributing_wrapper.html",
@@ -671,11 +679,6 @@
       "views": 12
     },
     {
-      "path": "/index.html",
-      "version": "main",
-      "views": 12
-    },
-    {
       "path": "/examples/Navier-Stokes/Cylinder-Flow-2D.html",
       "version": "main",
       "views": 11
@@ -714,8 +717,13 @@
       "path": "/examples/Time-Integrators/RK4.html",
       "version": "main",
       "views": 8
+    },
+    {
+      "path": "/examples/Time-Integrators/RK4.html",
+      "version": "main",
+      "views": 8
     }
   ],
-  "unique_pages": 222,
-  "views_total": 3581
+  "unique_pages": 221,
+  "views_total": 3594
 }
